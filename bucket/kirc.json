@@ -1,0 +1,19 @@
+{
+    "version": "2.1.0",
+    "description": "Fast, agent-ready container image CLI and OCI / Docker registry client for Kotlin & Java 25+",
+    "homepage": "https://github.com/cmdjulian/kirc",
+    "license": "MIT",
+    "url": "https://github.com/cmdjulian/kirc/releases/download/v2.1.0/kirc-windows-amd64.exe#/kirc.exe",
+    "hash": "sha256:e4d11560d6f0fd488a6d852f155544eebf978f95b1f03930eec129a25b681a3c",
+    "bin": "kirc.exe",
+    "checkver": {
+        "url": "https://github.com/cmdjulian/kirc/releases/latest",
+        "re": "v([\\d.]+)"
+    },
+    "autoupdate": {
+        "url": "https://github.com/cmdjulian/kirc/releases/download/v$version/kirc-windows-amd64.exe#/kirc.exe",
+        "hash": {
+            "url": "$url.sha256"
+        }
+    }
+}
